@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.11](https://github.com/k1LoW/octocov-cachegrind/compare/v0.2.10...v0.2.11) - 2026-12-13
+
+### Other Changes
+- chore(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/octocov-cachegrind/pull/88
+- chore(deps): bump the dependencies group with 3 updates by @dependabot[bot] in https://github.com/k1LoW/octocov-cachegrind/pull/87
+
 ## [v0.2.10](https://github.com/k1LoW/octocov-cachegrind/compare/v0.2.9...v0.2.10) - 2026-11-18
 
 ### Other Changes
